@@ -5,7 +5,7 @@
   <a href="www.linkedin.com/in/astitva-gaur-5a0b62328">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:astitvagaur962@gmail.com">
+  <a href="astitvagaur962@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" />
   </a>
 </p>
