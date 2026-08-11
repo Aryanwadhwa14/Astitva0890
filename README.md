@@ -64,4 +64,4 @@ Educational site breaking down AI/LLM concepts for beginners.
 
 ---
 
-<p align="center"><i>Open to AI Engineer / SDE opportunities — always happy to connect.</i></p>
+<p align="center"><i>Open to AI Engineer — always happy to connect.</i></p>
