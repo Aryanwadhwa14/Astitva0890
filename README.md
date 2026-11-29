@@ -1,12 +1,10 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:7c3aed&height=200&section=header&text=Astitva%20Gaur&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=GenAI%20%7C%20RAG%20%7C%20Agentic%20Systems&descAlignY=58" alt="Astitva Gaur" />
+<img width="100%" src="assets/banner.svg" alt="Astitva Gaur: GenAI, RAG, Agentic Systems" />
+
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=7C3AED&center=false&vCenter=true&width=600&lines=AI+Engineer+in+the+making;I+build+LLM+agents+that+use+tools;Co-author+of+an+LLM+memory+research+paper;Open+to+AI+Engineer+roles" alt="AI Engineer in the making" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=AI+Engineer+in+the+making;I+build+LLM+agents+that+use+tools;Co-author+of+an+LLM+memory+research+paper;Open+to+AI+Engineer+roles" alt="AI Engineer in the making" />
-</p>
-
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/astitva-gaur-5a0b62328"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:astitvagaur962@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -21,7 +19,7 @@
 - 🏆 3rd place, T-Hacks Hackathon
 - 🌱 Currently deepening LangChain, system design, and DSA
 
-<p align="center">
+<p align="left">
   <img src="assets/agent-flow.svg" alt="Question goes to an LLM agent, which calls tools and returns an answer" />
 </p>
 
@@ -48,10 +46,10 @@ Educational site breaking down AI/LLM concepts for beginners.
 
 ### 🛠️ Tech Stack
 
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,sqlite,sklearn,git,github&perline=8" alt="Python, FastAPI, Flask, MySQL, SQLite, scikit-learn, Git, GitHub" />
 </p>
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
@@ -64,22 +62,18 @@ Educational site breaking down AI/LLM concepts for beginners.
 
 ### 📊 GitHub Stats
 
-<p align="center">
+<p align="left">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Astitva0890&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Astitva0890&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
-<p align="center">
+<p align="left">
   <img src="https://streak-stats.demolab.com?user=Astitva0890&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ### 🐍 Contribution Snake
 
-<p align="center">
+<p align="left">
   <img src="https://raw.githubusercontent.com/Astitva0890/Astitva0890/output/snake.svg" alt="Snake eating my contribution graph" />
 </p>
 
-<p align="center"><i>Open to AI Engineer roles. Always happy to connect.</i></p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:7c3aed&height=100&section=footer" alt="" />
-</p>
+<p align="left"><i>Open to AI Engineer roles. Always happy to connect.</i></p>
