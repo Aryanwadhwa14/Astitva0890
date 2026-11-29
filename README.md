@@ -1,50 +1,27 @@
-<img width="100%" src="assets/banner.svg" alt="Astitva Gaur: GenAI, RAG, Agentic Systems" />
+<h1> Hey, I’m Astitva Gaur </h1>
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=7C3AED&center=false&vCenter=true&width=600&lines=AI+Engineer+in+the+making;I+build+LLM+agents+that+use+tools;Co-author+of+an+LLM+memory+research+paper;Open+to+AI+Engineer+roles" alt="AI Engineer in the making" />
-</p>
+# About Me:
+- I'm a **final year IT grad** who's passionate about building around AI systems.
+- Yes I am into research papers that blow my cognitive ability to think even louder.
+- Currently open to opportunities in AI/ML Engineering, Python Development, and AI-focused roles. I DON'T LIMIT MYSELF TO A SINGLE ROLE.
+If you're a founder or hiring manager looking for someone who doesn't just execute tasks but can think independently, take ownership, explore better solutions — let's connect!
+-  Co-author of a research paper on [how to improve memory efficiency in LLM-based AI agents](https://zenodo.org/records/19483083)
+---
+ 
+ ## Let's connect:
+ [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/astitva-gaur-5a0b62328/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:astitvagaur962@gmail.com) 
+ 
+---
+### Projects : 
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/astitva-gaur-5a0b62328"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:astitvagaur962@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+#### [Agentic Research Assistant](https://github.com/Astitva0890/Research_Atelier)
+- A LangGraph ReAct agent that decides when to search the web, look up a GitHub repo, or find arXiv papers, and shows its reasoning trace.
 
+#### [Resume Evaluator](https://github.com/Astitva0890/resume-evaluator)
+- Scores a PDF/DOCX resume against job requirements, with matched and missing skills and the reasoning. Strict extraction, semantic matching, schema-validated output.
 ---
 
-### 🧭 About Me
-
-- 🎓 4th-year B.Tech Information Technology student (GGSIPU, Delhi)
-- 🤖 Building toward an **AI Engineer** role: GenAI APIs, RAG pipelines, agentic workflows
-- 📄 Co-author of a [research paper on memory limitations in LLM-based AI agents](https://zenodo.org/records/19483083)
-- 🏆 3rd place, T-Hacks Hackathon
-- 🌱 Currently deepening LangChain, system design, and DSA
-
-<p align="left">
-  <img src="assets/agent-flow.svg" alt="Question goes to an LLM agent, which calls tools and returns an answer" />
-</p>
-
----
-
-### 🚀 Featured Projects
-
-#### 🔍 [Agentic Research Assistant](https://github.com/Astitva0890/Research_Atelier)
-A LangGraph ReAct agent that decides when to search the web, look up a GitHub repo, or find arXiv papers, and shows its reasoning trace.
-
-`LangGraph` `Llama 3.3 70B on Groq` `FastAPI` `Streamlit`
-
-#### 📄 [Resume Evaluator](https://github.com/Astitva0890/resume-evaluator)
-Scores a PDF/DOCX resume against job requirements, with matched and missing skills and the reasoning. Strict extraction, semantic matching, schema-validated output.
-
-`Llama 3.3 70B on Groq` `Pydantic` `FastAPI` `Streamlit`
-
-<!-- Add the real repo link, then remove these comment markers
-#### 🧠 [How AI Works](https://github.com/Astitva0890/REPO-NAME)
-Educational site breaking down AI/LLM concepts for beginners.
--->
-
----
-
-### 🛠️ Tech Stack
+### Tech Stack : 
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,sqlite,sklearn,git,github&perline=8" alt="Python, FastAPI, Flask, MySQL, SQLite, scikit-learn, Git, GitHub" />
@@ -59,21 +36,3 @@ Educational site breaking down AI/LLM concepts for beginners.
 </p>
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Astitva0890&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Astitva0890&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=Astitva0890&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-### 🐍 Contribution Snake
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/Astitva0890/Astitva0890/output/snake.svg" alt="Snake eating my contribution graph" />
-</p>
-
-<p align="left"><i>Open to AI Engineer roles. Always happy to connect.</i></p>
